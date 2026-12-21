@@ -12,11 +12,11 @@ Is an app opening on the wrong monitor? MonitorPin is a small, free tray app for
 
 | | |
 |---|---|
-| **App â†’ monitor rules** | "When *Notepad* opens a window, put it on monitor 2, maximized." Make as many rules as you need. |
+| **App → monitor rules** | "When *Notepad* opens a window, put it on monitor 2, maximized." Make as many rules as you need. |
 | **Works for every launch** | A Windows event hook spots new top-level windows the moment they appear, however the app was started. |
 | **Real monitor names** | Monitors appear in their real layout, with the names from their EDID (e.g. *Odyssey G5*), resolution, refresh rate and scaling. |
 | **Rules follow the screen** | A rule targets the physical monitor rather than "DISPLAY2", so it keeps working when Windows renumbers your displays. |
-| **4 placements** | Maximize Â· Fill screen (covers the work area) Â· Center (keeps its size) Â· Same spot (same relative position and size). |
+| **4 placements** | Maximize · Fill screen (covers the work area) · Center (keeps its size) · Same spot (same relative position and size). |
 | **Mixed DPI handled** | Moving between a 100% and a 150% monitor keeps the window the right size. |
 | **Move now** | Puts every open window of an app on its monitor with one click, or all pinned apps from the tray. |
 | **Per-rule switches** | Turn rules on and off, pause everything, *only the first window*, *wait before moving*, *title contains*. |
@@ -49,9 +49,9 @@ It's a single ~370 KB file with no installer. It needs the .NET Framework 4.8, w
 ### Choosing the app
 <p align="center"><img src="docs/rule-editor.png" width="440" alt="MonitorPin rule editor: app, target monitor, placement and options"></p>
 
-- Rules match the **process name** (`notepad.exe`, `chrome.exe`, `explorer.exe`, â€¦), so every window of that program counts. This includes windows opened from the Start menu, the taskbar, shortcuts, file associations and launchers such as Steam.
+- Rules match the **process name** (`notepad.exe`, `chrome.exe`, `explorer.exe`, …), so every window of that program counts. This includes windows opened from the Start menu, the taskbar, shortcuts, file associations and launchers such as Steam.
 - **Store apps** such as Calculator run inside `ApplicationFrameHost.exe`. MonitorPin looks inside that frame and matches the real app (`CalculatorApp.exe`).
-- **Only windows whose title containsâ€¦** is optional. It limits a rule to certain windows, for example one document or one Teams window.
+- **Only windows whose title contains…** is optional. It limits a rule to certain windows, for example one document or one Teams window.
 - **Pick a window** outlines the window under the mouse. Click to choose it, or press Esc or right-click to cancel. That click goes to MonitorPin only, so the app underneath doesn't react to it.
 
 <p align="center"><img src="docs/app-picker.png" width="380" alt="Running apps list"><br><img src="docs/pick-window.png" width="520" alt="Pick a window banner"></p>
@@ -80,7 +80,7 @@ It's a single ~370 KB file with no installer. It needs the .NET Framework 4.8, w
 ### Tray
 <p align="center"><img src="docs/tray-menu.png" width="330" alt="MonitorPin tray menu"></p>
 
-- Left-click the tray icon to open the window. Right-click it for your rules (each with an on/off switch), *Move pinned apps now*, *Add ruleâ€¦*, *Pause pinning*, *Start with Windows* and *Exit*.
+- Left-click the tray icon to open the window. Right-click it for your rules (each with an on/off switch), *Move pinned apps now*, *Add rule…*, *Pause pinning*, *Start with Windows* and *Exit*.
 - Running `MonitorPin.exe` a second time just brings up the open window. `MonitorPin.exe --quit` closes the copy that's running.
 
 ## FAQ
@@ -140,4 +140,4 @@ The code is C# WinForms, owner-drawn, per-monitor DPI aware, and has no NuGet ru
 
 ## License
 
-[MIT](LICENSE) Â© 2026 PriyanshuGeTRekT
+[MIT](LICENSE) © 2026 PriyanshuGeTRekT
