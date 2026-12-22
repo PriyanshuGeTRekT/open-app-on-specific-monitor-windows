@@ -12,7 +12,7 @@ A small, free tray app that makes any program always open on the monitor you cho
 
 [![Latest release](https://img.shields.io/github/v/release/PriyanshuGeTRekT/open-app-on-specific-monitor-windows?style=flat-square&color=4CC2FF)](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/total?style=flat-square&color=4CC2FF)](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/releases)
-[![Stars](https://img.shields.io/github/stars/PriyanshuGeTRekT/open-app-on-specific-monitor-windows?style=flat-square&color=4CC2FF)](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/stargazers)
+[![Stars](https://img.shields.io/github/stars/PriyanshuGeTRekT/open-app-on-specific-monitor-windows?style=flat-square&color=4CC2FF)](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows)
 [![Build](https://img.shields.io/github/actions/workflow/status/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/build.yml?branch=main&style=flat-square)](https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/github/license/PriyanshuGeTRekT/open-app-on-specific-monitor-windows?style=flat-square&color=4CC2FF)](LICENSE)
 <br>
