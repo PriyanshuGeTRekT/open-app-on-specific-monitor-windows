@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas (Discussions)
+    url: https://github.com/PriyanshuGeTRekT/open-app-on-specific-monitor-windows/discussions
+    about: Ask a question or share how you use MonitorPin.
+  - name: Video guide
+    url: https://youtu.be/37CUFOgl7Nc
+    about: Watch how to set up MonitorPin step by step.

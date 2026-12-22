@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace MonitorPin
 {
-    /// <summary>Create or edit a rule: app â†’ monitor â†’ placement â†’ options.</summary>
+    /// <summary>Create or edit a rule: app → monitor → placement → options.</summary>
     internal sealed class RuleEditorForm : CanvasForm
     {
         readonly AppController app;

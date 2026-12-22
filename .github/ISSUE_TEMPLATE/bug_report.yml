@@ -1,0 +1,57 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Privacy:** if you paste logs, paths or settings, replace your Windows username with `USERNAME`.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type `winver` and copy the version line.
+      placeholder: Windows 11 24H2 (build 26100)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MonitorPin version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: monitors
+    attributes:
+      label: Monitor layout
+      description: Number of monitors, resolution, scaling (e.g. 100% / 150%), which one is the main display.
+      placeholder: "2 monitors: 2560x1440 @ 100% (main) + 1920x1080 @ 125%"
+  - type: input
+    id: app
+    attributes:
+      label: App the rule is for
+      placeholder: notepad.exe
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add a rule for ...
+        2. Open the app from ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead? The recent activity list or `%APPDATA%\MonitorPin\activity.log` helps (replace your username with `USERNAME`).
+    validations:
+      required: true
